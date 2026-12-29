@@ -35,16 +35,18 @@
     "productName": "Snappier",
     "asar": false,
     "icon": "build/icon",
-    "afterSign": "scripts/notarize.mjs",
     "mac": {
       "category": "public.app-category.education",
       "target": ["dmg"],
       "icon": "build/icon.icns",
-      "identity": "Developer ID Application: venkata naga ravikumar thirumalasetty (72Y63CF3P9)",
+      "identity": "venkata naga ravikumar thirumalasetty (72Y63CF3P9)",
       "hardenedRuntime": true,
       "gatekeeperAssess": false,
       "entitlements": "build/entitlements.mac.plist",
       "entitlementsInherit": "build/entitlements.mac.plist",
+      "notarize": {
+        "teamId": "72Y63CF3P9"
+      },
       "extendInfo": {
         "NSScreenCaptureUsageDescription": "Snappier captures your screen to read and answer questions.",
         "LSUIElement": false
