@@ -1,6 +1,6 @@
 {
   "name": "snappier",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI study assistant — screenshot any question, get an instant answer",
   "main": "out/main/index.mjs",
   "scripts": {
