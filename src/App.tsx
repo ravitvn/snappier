@@ -282,7 +282,7 @@ async function callGemini(apiKey: string, imageData: string, onChunk: (t: string
   const SYSTEM = "You are Snappier, a friendly AI tutor for students. Look at the screenshot and answer whatever question or problem you see. For math, use LaTeX notation: inline with $...$ and display with $$...$$. For diagrams that would help, use Mermaid code blocks. Keep answers clear and encouraging. Respond with exactly [skip] ONLY if there is no question visible at all."
 
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${apiKey}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
